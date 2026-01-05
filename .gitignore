@@ -1,0 +1,24 @@
+# OS Files
+.DS_Store
+Thumbs.db
+
+# Editor Files
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Temporary Files
+*.tmp
+*.log
+*.cache
+
+# Large Media Files
+*.mp4
+*.mov
+*.avi
+*.mkv
+
+# Environment
+.env
+.env.local
