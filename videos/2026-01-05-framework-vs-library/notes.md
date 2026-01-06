@@ -15,6 +15,8 @@ my code:
 
 #### Without Library or Framework (Pure Python)
 
+We’re doing this in pure Python, meaning no external libraries or frameworks — only the Python standard library. We’ll use socket because it comes with Python.
+
 Docs: 
 Socket: https://docs.python.org/3/library/socket.html
 Socket objects: https://docs.python.org/3/library/socket.html#socket-objects.
@@ -106,7 +108,7 @@ Cookie: ajs_anonymous_id=4fd73493-7fe4-4fd4-bc4c-f63447bea2f8; username-localhos
 >>> client_socket.close()
 ```
 
-Using library:
+- Using library:
 
 ```python
 from flask import Flask
@@ -120,7 +122,7 @@ def hello():
 app.run()
 ```
 
-Using Framework:
+- Using Framework:
 
 ```python
 from django.http import HttpResponse
