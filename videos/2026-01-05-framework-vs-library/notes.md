@@ -67,6 +67,12 @@ The server socket is like a receptionist. When a client arrives, the receptionis
 
 ![socket_client_server_flow.jpg](assets/socket_client_server_flow.jpg)
 
+We can add the Figma make file too here - videos/2026-01-05-framework-vs-library/assets/server_client_interactions.make
+
+Also, I have created a debugger so we can use two CLIs to check what's happening using the `curl localhost:8080`.
+
+
+
 ```
 python3
 Python 3.13.7 (main, Aug 14 2025, 11:12:11) [Clang 17.0.0 (clang-1700.0.13.3)] on darwin
